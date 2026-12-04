@@ -89,6 +89,6 @@ Authorization: Bearer <key>
 
 ## 许可
 
-MIT，中英双语。`LICENSE` 里英文原文为准，中文译文仅供参考。
+MIT。`LICENSE` 是标准英文原文（GitHub 可自动识别为 MIT），中文参考译文在 [`LICENSE.zh-CN.md`](LICENSE.zh-CN.md)，仅供参考、不具法律效力。
 
 脚本头部注释与面板底部均保留作者署名；二次分发请保留出处。
